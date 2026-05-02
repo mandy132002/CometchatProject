@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+backend/data/db.json
+
+.venv/
+
+.DS_Store
+**/.DS_Store
+~$*.docx
